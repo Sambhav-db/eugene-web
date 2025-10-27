@@ -2,6 +2,223 @@ body{
 background-color: #f1f6f5;
 }
 
+/* Login module css */
+.body-bg{
+    background-color: #f1f6f5;
+}
+
+.form-control{
+    background: #f1f6f5 !important;
+    border: 2px solid #71A99A !important;
+    border-radius: 8px !important;
+    /* height: 45px; */
+}
+.form-control:focus{
+    box-shadow: none !important;
+}
+
+.login-card{
+    border-radius: 10px;
+    background: #FFF;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+    max-width: 500px;
+    border-radius: 12px;
+}
+
+.title{
+    color: #66988B;
+}
+
+.dark-bg{
+    background-color: #8ccdbb;
+}
+
+.login-left{
+    align-items: end;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: 50px;
+}
+
+.login-left img{
+    width: 85%;
+}
+
+.btn-bg{
+    background-color: #71a99a !important;
+}
+
+.button-primary{
+    background-color: #71a99a !important;
+    padding: 10px 25px 10px 25px;
+    border-radius: 5px;
+    border: 1px solid #71A99A;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.logo-login{
+    width: 69px;
+    height: 61px;
+}
+
+.login-title{
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.login-heading{
+    color: #66988B;
+    text-align: center;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 35px; /* 116.667% */
+    text-transform: capitalize;
+}
+
+.input-label{
+    color: #2A2A2A;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.forgot-text{
+    color: #8B8B8B;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-check-input:checked {
+    background-color: #000000 !important;
+    border-color: #000000 !important;
+    box-shadow: none !important;
+}
+
+input#rememberMe {
+    border-radius: 0;
+    box-shadow: none;
+    border: 2px solid #000;
+}
+
+.noaccount-text{
+    color: #8B8B8B;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.signup-text{
+    color: #71A99A;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.pass-input span{
+    position: absolute;
+    right: 15px;
+    top: 70%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #6c757d;
+}
+
+.signup-sidebar{
+    width: 300px ;
+    padding: 88px 35px;
+}
+
+.text-step{
+    color: #646464;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.upload-box {
+    border: 2px dashed #c7c7c7 !important;
+    transition: border-color 0.2s ease;
+    cursor: pointer;
+    min-height: 140px;
+}
+.upload-box:hover {
+    border-color: #198754;
+}
+.upload-box input {
+    cursor: pointer;
+}
+
+.after-input{
+    color: #B1B1B1;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.form-title{
+    color: #000;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 18px; /* 90% */
+}
+
+.form-title-basic{
+    color:#252525;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.stepform-title{
+    color: #66988B;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.stepform-desc{
+    color: #3D3D3D;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.step-checkbox{
+    color: #333;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%; 
+}
+
+.step-checkbox span{
+    font-weight: 600;
+}
+
+.stepfour-card img{
+    width: 250px;
+}
+
+.stepfour-card h4{
+    color: #71A99A;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+.under-review{
+    display: flex;
+    width: 644px;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.custom-card{
+    border-radius: 10px;
+    background: #ffffff;
+    border: none;
+}
+/* end mlogin css  */
 .sidebar .menu-wrapper li .menu-item.active,
 .sidebar .menu-wrapper li .menu-item:hover{
 border-radius: 8px;

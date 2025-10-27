@@ -9,28 +9,47 @@ import MyService from './pages/MyServices';
 import Setting from './pages/Settings';
 import Statement from './pages/Statement';
 import Payout from './pages/Payout';
+import LoginPage from './Login/LoginPage';
+import SignupLayout from './Signup/SignupLayout';
+import PersonalDetailsSettings from './pages/PersonalDetailsSettings';
+
+
+function AppLayout() {
+  return (
+    <div className="d-flex">
+      <Sidebar />
+      <div className="flex-grow-1">
+        <Header />
+        <div className="p-3">
+          <Routes>
+            <Route path="/dashboard" element={<Dashboard />} />
+            <Route path="/staff" element={<Staff />} />
+            <Route path="/business-profile" element={<BusinessProfile />} />
+            <Route path="/my-services" element={<MyService />} />
+            <Route path="/settings" element={<Setting />} />
+                <Route path="/settings/personaldetails" element={<PersonalDetailsSettings />} /> 
+                   
+            <Route path="/statement" element={<Statement />} />
+            <Route path="/payout" element={<Payout />} />
+          </Routes>
+        </div>
+        <Footer />
+      </div>
+    </div>
+  );
+}
 
 function App() {
   return (
     <Router>
-      <div className="d-flex">
-        <Sidebar />
-        <div className="flex-grow-1">
-          <Header />
-          <div className="p-3">
-            <Routes>
-              <Route path="/" element={<Dashboard />} />
-              <Route path="/staff" element={<Staff />} />
-              <Route path="/business-profile" element={<BusinessProfile />} />
-              <Route path="/my-services" element={<MyService />} />
-              <Route path="/settings" element={<Setting />} />
-              <Route path="/statement" element={<Statement />} />
-              <Route path="/payout" element={<Payout />} />
-            </Routes>
-          </div>
-          <Footer />
-        </div>
-      </div>
+      <Routes>
+        {/* Auth routes */}
+        <Route path="/" element={<LoginPage />} />
+        <Route path="/signup" element={<SignupLayout />} />
+
+        {/* Main layout routes */}
+        <Route path="/*" element={<AppLayout />} />
+      </Routes>
     </Router>
   );
 }
