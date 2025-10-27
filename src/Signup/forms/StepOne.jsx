@@ -6,9 +6,7 @@ export default function StepOne({ nextStep }) {
       const [showPassword, setShowPassword] = useState(false);
       const [showCPassword, setShowCPassword] = useState(false);
     
-      const togglePassword = () => {
-        setShowPassword(prev => !prev);
-      };
+      const togglePassword = () => {setShowPassword(prev => !prev);};
       const toggleCPassword = () => setShowCPassword(prev => !prev);
 
   return (

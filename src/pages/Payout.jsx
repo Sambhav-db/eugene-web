@@ -60,8 +60,8 @@ function Payout() {
           {/* Row 2 */}
           <div className="d-flex justify-content-between align-items-center">
             <div className="d-flex justify-content-around align-items-center gap-5 text-muted small">
-                <div className='d-flex justify-content-around align-items-center gap-2'><CalendarDays size={18 }/> {payment.date}, {payment.time} </div>
-                <div className='d-flex justify-content-around align-items-center gap-2'><Clock size={18} /> {payment.duration}</div>
+                <div className='d-flex justify-content-around align-items-start gap-2'><CalendarDays size={18 }/> {payment.date}, {payment.time} </div>
+                <div className='d-flex justify-content-around align-items-start gap-2'><Clock size={18} /> {payment.duration}</div>
             </div>
             <button className="payout-button">View Details <CircleArrowOutUpRight size={15} /> </button>
           </div>
