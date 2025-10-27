@@ -4,21 +4,23 @@ import React, { useState } from "react";
 export default function StepOne({ nextStep }) {
 
       const [showPassword, setShowPassword] = useState(false);
+      const [showCPassword, setShowCPassword] = useState(false);
     
       const togglePassword = () => {
         setShowPassword(prev => !prev);
       };
+      const toggleCPassword = () => setShowCPassword(prev => !prev);
 
   return (
 
-    <div lassName=" p-4">
+    <div lassName="container">
         <h4 className="mb-2 stepform-title">Create Your Account</h4>
         <p className="text-muted stepform-desc">Begin your journey with us by setting up your account credentials</p>
         
         <div className="custom-card">
-            <div className="p-5">
+            <div className="p-3">
+                <p className="form-title-basic">Basic Information</p>
                 <div className="row g-4 ">
-                    <p className="form-title-basic m-0">Basic Information</p>
                     <div className="col-md-6">
                         <label className="form-label input-label">Name</label>
                         <input type="text" className="form-control" placeholder="John Doe" />
@@ -43,6 +45,7 @@ export default function StepOne({ nextStep }) {
                         <label className="form-label input-label">Sex</label>
                         <input type="text" className="form-control" placeholder="123 Street, City" />
                     </div>
+                     {/* Password */}
                     <div className="col-md-6 position-relative">
                         <label htmlFor="password" className="form-label input-label">Password:</label>
                         <input
@@ -68,19 +71,21 @@ export default function StepOne({ nextStep }) {
                         {showPassword ? <EyeClosed size={20} /> : <Eye size={20} />}
                         </span>
                     </div>
+
+                    {/* Confirm Password */}
                     <div className="col-md-6 position-relative">
-                        <label htmlFor="password" className="form-label input-label">Password:</label>
+                        <label htmlFor="Cpassword" className="form-label input-label">Confirm Password:</label>
                         <input
-                        type={showPassword ? 'text' : 'password'}
+                        type={showCPassword ? 'text' : 'password'}
                         className="form-control pe-5"
-                        id="password"
+                        id="Cpassword"
                         placeholder="********"
                         style={{
-                            WebkitTextSecurity: showPassword ? 'none' : 'asterisk'
+                            WebkitTextSecurity: showCPassword ? 'none' : 'asterisk'
                         }}
                         />
                         <span
-                        onClick={togglePassword}
+                        onClick={toggleCPassword}
                         style={{
                             position: 'absolute',
                             right: '25px',
@@ -90,7 +95,7 @@ export default function StepOne({ nextStep }) {
                             color: '#6c757d'
                         }}
                         >
-                        {showPassword ? <EyeClosed size={20} /> : <Eye size={20} />}
+                        {showCPassword ? <EyeClosed size={20} /> : <Eye size={20} />}
                         </span>
                     </div>
                 </div>

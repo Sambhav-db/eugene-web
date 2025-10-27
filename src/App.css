@@ -77,7 +77,6 @@ background-color: #f1f6f5;
     font-size: 30px;
     font-style: normal;
     font-weight: 600;
-    line-height: 35px; /* 116.667% */
     text-transform: capitalize;
 }
 
@@ -555,4 +554,64 @@ border-radius: 4px;
 color: #71A99A;
 border: 1px solid #71A99A;
 background-color: #71A99A1A;
+}
+
+
+/* Responsive Fixes */
+@media (max-width: 1024px) {
+    .under-review{
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+  .login-card {
+    width: 100%;
+    padding: 2rem 1.5rem;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .login-heading {
+    font-size: 1.25rem;
+  }
+
+  .pass-input span.password-toggle {
+    top: 36px;
+  }
+
+  .forgot-text {
+    font-size: 0.9rem;
+  }
+
+  .noaccount-text {
+    font-size: 0.9rem;
+  }
+  .stepfour-card img{
+    width: 250px;
+  }
+}
+
+@media (max-width: 576px) {
+    .sidebar div{
+        max-height: max-content;
+    }
+}
+
+@media (max-width: 480px) {
+  .login-heading {
+    font-size: 1.1rem;
+  }
+  .logo-login {
+    max-width: 80px;
+  }
+  .btn-bg {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+
 }

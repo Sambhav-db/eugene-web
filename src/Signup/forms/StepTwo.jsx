@@ -202,8 +202,10 @@ export default function StepTwo({ nextStep, prevStep }) {
       </div>
 
       {/* Footer Buttons */}
-      <div className="d-flex justify-content-center mt-4">
-        
+      <div className="d-flex justify-content-center mt-4 gap-2">
+        <button className="btn text-white py-2 px-5 btn-bg" onClick={prevStep}>
+          Back
+        </button>
         <button className="btn text-white py-2 px-5 btn-bg" onClick={nextStep}>
           Continue
         </button>

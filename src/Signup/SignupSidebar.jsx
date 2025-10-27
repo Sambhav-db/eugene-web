@@ -9,7 +9,7 @@ export default function SignupSidebar({ currentStep }) {
   ];
 
   return (
-    <div className="d-flex flex-column h-100 justify-content-start p-4 gap-4 vh-100 signup-sidebar" >
+    <div className="d-flex flex-column h-100 justify-content-start p-4 gap-2 vh-100 signup-sidebar" >
       {/* Logo */}
       <div className="text-center">
         <img src={logo} alt='login image'className="logo-login"/>
