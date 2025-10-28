@@ -12,6 +12,7 @@ import Payout from './pages/Payout';
 import LoginPage from './Login/LoginPage';
 import SignupLayout from './Signup/SignupLayout';
 import PersonalDetailsSettings from './pages/PersonalDetailsSettings';
+import BusinessDetailsSettings from './pages/BusinessDetailsSettings';
 
 
 function AppLayout() {
@@ -27,8 +28,9 @@ function AppLayout() {
             <Route path="/business-profile" element={<BusinessProfile />} />
             <Route path="/my-services" element={<MyService />} />
             <Route path="/settings" element={<Setting />} />
-                <Route path="/settings/personaldetails" element={<PersonalDetailsSettings />} /> 
-                   
+                <Route path="/settings/personal-details" element={<PersonalDetailsSettings />} />
+                <Route path="/settings/business-details" element={<BusinessDetailsSettings />} /> 
+
             <Route path="/statement" element={<Statement />} />
             <Route path="/payout" element={<Payout />} />
           </Routes>

@@ -6,7 +6,7 @@ import settingsImg from '../assets/settings.png'; // Use your own image path
 
 const Setting = () => {
   const settingOptions = [
-    { label: 'Personal Information', path: '/settings/personaldetails' },
+    { label: 'Personal Information', path: '/settings/personal-details' },
     { label: 'Business Details', path: '/settings/business-details' },
     { label: 'Notifications', path: '/settings/notifications' },
     { label: 'Privacy Policy', path: '/settings/privacy-policy' },

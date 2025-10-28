@@ -19,7 +19,7 @@ function Sidebar() {
       </div>
 
       <ul className="menu-wrapper nav flex-column gap-1 mb-auto">
-        <li className=''><Link className={`menu-item nav-link ${isActive('/') ? 'active' : ''}`} to="/dashboard"> <House size={18} /> Dashboard</Link></li>
+        <li><Link className={`menu-item nav-link ${isActive('/dashboard') ? 'active' : ''}`} to="/dashboard"> <House size={18} /> Dashboard</Link></li>
         <li><Link className={`menu-item nav-link ${isActive('/staff') ? 'active' : ''}`} to="/staff"> <House size={18} /> Staff</Link></li>
         <li><Link className={`menu-item nav-link ${isActive('/business-profile') ? 'active' : ''}`} to="/business-profile"> <Building size={18} /> Business Profile</Link></li>
         <li><Link className={`menu-item nav-link ${isActive('/my-services') ? 'active' : ''}`} to="/my-services"> <Package size={18} /> My Services</Link></li>

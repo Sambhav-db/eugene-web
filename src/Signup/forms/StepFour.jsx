@@ -4,7 +4,8 @@ import { Link } from "react-router-dom";
 
 export default function StepFour() {
   return (
-    <div className="d-flex justify-content-center align-items-center h-100">
+    <div className="container">
+      <div className="d-flex justify-content-center align-items-center h-100">
       <div className="custom-card p-5 text-center stepfour-card w-100" >
         <div className="d-flex flex-column align-items-center" >
             <div>
@@ -26,6 +27,7 @@ export default function StepFour() {
         
 
       </div>
+    </div>
     </div>
   );
 }
